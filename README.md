@@ -1,5 +1,3 @@
-# PyFileOrganizer-GUI
-
 # 📂 Smart Organizer Pro - Intelligente Dateiverwaltung
 
 **Smart Organizer Pro** ist eine leistungsstarke, multithreaded Desktop-Anwendung zur Automatisierung der Dateiorganisation. Entwickelt mit **Python** und **Tkinter**, hilft sie Benutzern, unordentliche Verzeichnisse aufzuräumen, indem sie Dateien in Kategorien sortiert, Duplikate entfernt und den Speicherplatz effizient verwaltet.
